@@ -852,3 +852,11 @@ img.op-off{object-position:72% 50%;}
 /* team all'ingresso (DSCF2244) a schermo intero: sul telefono restano dentro tre teste su quattro, nessuna tagliata */
 img.op-team{object-position:50% 27%;}
 @media (max-width:600px){img.op-team{object-position:90% 27%;}}
+
+/* feedback 16/12: «Da oltre 40 anni a Gaggiano» in alto, visibile appena si entra e in tutte e tre le scene */
+.anni.anni-top{position:absolute;z-index:7;left:6vw;top:calc(76px + clamp(1.2rem,4vh,2.6rem));margin:0;pointer-events:none;}
+.anni.anni-top b{font-size:clamp(4rem,7vw,6.4rem);}
+.anni.anni-top .pre,.anni.anni-top .post{font-size:.86rem;}
+@media (max-width:640px){.anni.anni-top{top:calc(64px + 1.2rem);}.anni.anni-top b{font-size:3.4rem;}.anni.anni-top .pre,.anni.anni-top .post{font-size:.72rem;}}
+/* officina v3 (AI, 16/12): due persone ai lati, il punto focale al 25% le tiene intere su ogni formato */
+img[src*="foto-officina-v3"]{object-position:35% 50%;}
