@@ -860,3 +860,11 @@ img.op-team{object-position:50% 27%;}
 @media (max-width:640px){.anni.anni-top{top:calc(64px + 1.2rem);}.anni.anni-top b{font-size:3.4rem;}.anni.anni-top .pre,.anni.anni-top .post{font-size:.72rem;}}
 /* officina v3 (AI, 16/12): due persone ai lati, il punto focale al 25% le tiene intere su ogni formato */
 img[src*="foto-officina-v3"]{object-position:35% 50%;}
+
+/* Azienda: la foto del team intera, accanto ai capitoli */
+.storia{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:start;}
+.storia-foto{margin:0;position:sticky;top:7rem;}
+.storia-foto img{display:block;width:100%;height:auto;}
+@media (max-width:860px){.storia{grid-template-columns:1fr;}.storia-foto{position:static;order:-1;}}
+
+.phero img[src*="foto-officina-v3"]{object-position:66% 50%;}
