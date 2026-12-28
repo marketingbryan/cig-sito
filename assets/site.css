@@ -868,3 +868,6 @@ img[src*="foto-officina-v3"]{object-position:35% 50%;}
 @media (max-width:860px){.storia{grid-template-columns:1fr;}.storia-foto{position:static;order:-1;}}
 
 .phero img[src*="foto-officina-v3"]{object-position:66% 50%;}
+
+/* Showroom, «Tutto da toccare»: scatti verticali interi */
+.rgal.vert .gal-i,.rgal.vert .gal-i img{aspect-ratio:3/4;height:auto;}
